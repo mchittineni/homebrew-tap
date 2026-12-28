@@ -1,8 +1,8 @@
 class TfArch < Formula
   desc "Turn Terraform plans into cloud architecture diagrams (AWS, GCP, Azure)"
   homepage "https://github.com/mchittineni/tf-arch-diagram-generator"
-  url "https://registry.npmjs.org/tf-arch-diagram-generator/-/tf-arch-diagram-generator-1.6.1.tgz"
-  sha256 "f70f720ee225f771b61c05212565cf4b8ef6fbcc03a493add906316f6af4c610"
+  url "https://registry.npmjs.org/tf-arch-diagram-generator/-/tf-arch-diagram-generator-1.6.2.tgz"
+  sha256 "5f38dc809fc2d8022caa11702aca7e3b4a6b9a032fc066cefc76762e0f38e9ad"
   license "MIT"
 
   depends_on "node"
@@ -13,7 +13,7 @@ class TfArch < Formula
   end
 
   test do
-    assert_equal "1.6.1", shell_output("#{bin}/tf-arch --version").strip
+    assert_equal "1.6.2", shell_output("#{bin}/tf-arch --version").strip
 
     (testpath/"plan.json").write <<~JSON
       {
