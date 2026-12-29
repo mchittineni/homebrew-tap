@@ -24,7 +24,7 @@ env:
 jobs:
   lint:
     name: Style and audit
-    runs-on: macos-latest
+    runs-on: ubuntu-24.04
     timeout-minutes: 15
 
     steps:
@@ -112,7 +112,7 @@ jobs:
 
     if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
 
-    runs-on: macos-latest
+    runs-on: ubuntu-24.04
     timeout-minutes: 10
 
     steps:
